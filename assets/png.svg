@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW 2019 (64-Bit) -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="215.9mm" height="279.4mm" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 21590 27940"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+   <clipPath id="id0">
+    <rect x="1898.62" y="4903.27" width="17983.22" height="17746.16"/>
+   </clipPath>
+   <clipPath id="id1">
+    <rect x="1195.23" y="4903.26" width="7441.97" height="2954.67"/>
+   </clipPath>
+ </defs>
+ <g id="Capa_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g style="clip-path:url(#id0)">
+   <image x="1898.62" y="4903.27" width="17983.22" height="17746.16" xlink:href="png_Images\png_ImgID1.png"/>
+  </g>
+  <g style="clip-path:url(#id1)">
+   <image x="1195.23" y="4903.27" width="7441.96" height="2954.66" xlink:href="png_Images\png_ImgID2.png"/>
+  </g>
+ </g>
+</svg>
