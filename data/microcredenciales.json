@@ -1,0 +1,32 @@
+[
+  {
+    "id": "blockchain",
+    "slug": "/microcredenciales/blockchain",
+    "title": "Blockchain y contratos inteligentes",
+    "desc": "Comprende la tecnología blockchain, tokenización y contratos inteligentes para diseñar soluciones seguras, auditables y trazables en entornos reales."
+  },
+  {
+    "id": "inteligencia-artificial",
+    "slug": "/microcredenciales/inteligencia-artificial",
+    "title": "Inteligencia artificial aplicada",
+    "desc": "Aplica modelos de IA y aprendizaje automático para automatizar procesos, generar insights y optimizar decisiones en contextos productivos."
+  },
+  {
+    "id": "seo",
+    "slug": "/microcredenciales/seo",
+    "title": "SEO y posicionamiento digital",
+    "desc": "Domina estrategias de optimización en buscadores, contenido indexable y autoridad de marca para mejorar visibilidad, tráfico y conversión."
+  },
+  {
+    "id": "data-mining",
+    "slug": "/microcredenciales/data-mining",
+    "title": "Minería de datos y analítica",
+    "desc": "Extrae patrones de datos masivos, interpreta métricas clave y genera reportes accionables para toma de decisiones basada en evidencia."
+  },
+  {
+    "id": "ciberseguridad",
+    "slug": "/microcredenciales/ciberseguridad",
+    "title": "Ciberseguridad y protección de la información",
+    "desc": "Identifica vulnerabilidades, implementa controles de seguridad y aplica buenas prácticas de resguardo de datos frente a ataques y fraudes."
+  }
+]

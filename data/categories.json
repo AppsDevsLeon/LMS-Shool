@@ -1,0 +1,43 @@
+[
+  {
+    "id": "inteligencia-artificial",
+    "title": "Inteligencia Artificial",
+    "slug": "Inteligencia Artificial",
+    "icon": "BrainCircuit"
+  },
+  {
+    "id": "ia-ml",
+    "title": "Inteligencia Artificial & Machine Learning",
+    "slug": "Inteligencia Artificial & Machine Learning",
+    "icon": "Cpu"
+  },
+  { "id": "diseno-grafico", "title": "Diseño Gráfico", "slug": "/categories/diseno-grafico", "icon": "Palette" },
+  { "id": "ux-ui-producto", "title": "UX/UI & Producto", "slug": "/categories/ux-ui-producto", "icon": "Layout" },
+  { "id": "marketing-digital", "title": "Marketing Digital", "slug": "/categories/marketing-digital", "icon": "Megaphone" },
+  { "id": "redes-sociales", "title": "Redes Sociales & Community", "slug": "/categories/redes-sociales", "icon": "Users" },
+  { "id": "seo-contenido", "title": "SEO & Contenido", "slug": "/categories/seo-contenido", "icon": "Search" },
+  { "id": "finanzas-contabilidad", "title": "Finanzas & Contabilidad", "slug": "/categories/finanzas-contabilidad", "icon": "Coins" },
+  { "id": "emprendimiento-negocios", "title": "Emprendimiento & Negocios", "slug": "/categories/emprendimiento-negocios", "icon": "Briefcase" },
+  { "id": "programacion-desarrollo", "title": "Programación & Desarrollo", "slug": "/categories/programacion-desarrollo", "icon": "Code" },
+  { "id": "devops-cloud", "title": "DevOps & Cloud", "slug": "/categories/devops-cloud", "icon": "Cloud" },
+  { "id": "datos-ia", "title": "Datos & IA", "slug": "/categories/datos-ia", "icon": "BarChart3" },
+  { "id": "blockchain-web3", "title": "Blockchain & Web3", "slug": "/categories/blockchain-web3", "icon": "Wallet" },
+  { "id": "ciberseguridad", "title": "Ciberseguridad", "slug": "/categories/ciberseguridad", "icon": "ShieldCheck" },
+  { "id": "gestion-proyectos", "title": "Gestión de Proyectos & Metodologías", "slug": "/categories/gestion-proyectos", "icon": "ClipboardList" },
+  { "id": "rrhh-cumplimiento", "title": "RR.HH. & Cumplimiento", "slug": "/categories/rrhh-cumplimiento", "icon": "BadgeCheck" },
+  { "id": "prl-seguridad", "title": "Prevención de Riesgos Laborales", "slug": "/categories/prl-seguridad", "icon": "HardHat" },
+  { "id": "alimentacion-manipulacion", "title": "Alimentación & Manipulación", "slug": "/categories/alimentacion-manipulacion", "icon": "Utensils" },
+  { "id": "logistica-operaciones", "title": "Logística & Operaciones", "slug": "/categories/logistica-operaciones", "icon": "Truck" },
+  { "id": "calidad-iso", "title": "Calidad & ISO", "slug": "/categories/calidad-iso", "icon": "Award" },
+  { "id": "salud-bienestar", "title": "Salud & Bienestar", "slug": "/categories/salud-bienestar", "icon": "HeartPulse" },
+  { "id": "educacion-docencia", "title": "Educación & Docencia", "slug": "/categories/educacion-docencia", "icon": "GraduationCap" },
+  { "id": "audio-video", "title": "Audio/Video & Contenidos", "slug": "/categories/audio-video", "icon": "Video" },
+  { "id": "derecho-datos", "title": "Derecho & Protección de Datos", "slug": "/categories/derecho-datos", "icon": "Scale" },
+  { "id": "transporte-maritimo", "title": "Transporte & Marítimo", "slug": "/categories/transporte-maritimo", "icon": "Ship" }
+
+
+
+
+
+
+]

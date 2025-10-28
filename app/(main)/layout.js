@@ -1,0 +1,36 @@
+"use client";
+
+import MainNav from '@/components/main-nav';
+import SiteFooter from '@/components/site-footer';
+import Link from 'next/link';
+import { SessionProvider } from "next-auth/react";
+
+// Enlaces de navegación principales
+const navLinks = [
+  { title: "Inicio", href: "/" },
+  { title: "Catálogo de cursos", href: "/catalog" },
+  { title: "Mis cursos y planes de aprendizaje", href: "/my-learning" },
+];
+
+export default function MainLayout({ children }) {
+  return (
+    <div className="flex min-h-screen flex-col">
+      {/* Encabezado del sitio */}
+      <header className="z-40 bg-background/60 backdrop-blur-md fixed top-0 left-0 right-0 border-b">
+        <SessionProvider>
+          <div className="container flex h-20 items-center justify-between py-6">
+            <MainNav items={navLinks} />
+          </div>
+        </SessionProvider>
+      </header>
+
+      {/* Contenido principal */}
+      <main className="flex-1 pt-20 flex flex-col border-b border-gray-700">
+        {children}
+      </main>
+
+      {/* Pie de página */}
+      <SiteFooter />
+    </div>
+  );
+}
